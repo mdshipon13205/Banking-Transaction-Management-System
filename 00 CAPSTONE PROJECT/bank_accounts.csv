@@ -1,0 +1,11 @@
+AccountNumber,Role,Name,DateOfBirth,Gender,Phone,Email,Address,Username,PasswordCipher,Balance
+1006,Admin,Ikhtiar Ahmed,20/11/2004,Male,01998309348,ikhtiar000@gmail.com,Jashore,ikhtiar00,0B0A061F3A0411354255,5000.00
+1007,Cashier,Amit Dutta,11/11/1999,Male,01900100019,amit00@gmail.com,Jashore,amit99,030C071F135553,700.00
+1008,AccountOfficer,Al Mostakim,11/11/1995,Male,01500000001,jarif99@gmail.com,Rangpur,jarif00,08001C0235255345,600.00
+1009,Customer,Fariya Jahan,20/12/2005,Female,01699000001,jfaria00@gmail.com,Rangpur,jfariya00,08070F193A04234542,10000.00
+1010,Customer,Fahmeedah Tasneem,09/12/2004,Female,01500000001,fahmeedah00@gmail.com,Jashore,fahmeedah,04000606360007141A257B55,24367.00
+1011,Customer,Arafat Molla,20/11/2001,Male,01400000002,arafat00@gmail.com,Faridpur,molla00,03130F0D3211234542,600.00
+1012,Customer,Tamim Iqbal ,11/11/1998,Male,01999999990,tamim00@gmail.com,Dhaka,tamim00,160003023E255345,2000.00
+1013,Customer,Shakib Al Hasan,22/09/1997,Male,01998562345,sakib00@gmail.com,Dhaka,sakib88,11090F003A07234542,9000.00
+1014,Customer,Al Ashik,07/02/2003,Male,01823873983,ashik000@gmail.com,dhaka,ashik99,0312060238255345,900.00
+1015,Customer,Sadik Adnan,19/12/2000,Male,01928392889,adnan99@gmail.com,Bogura,adnan99,0305000A3D255345,800.00
